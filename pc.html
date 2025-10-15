@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PC & Laptop - BitBloom</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        background: #f8f8fa;
+        color: #111;
+      }
+      .navbar {
+        background: linear-gradient(90deg, #2a003f, #6a0dad);
+        padding: 15px;
+      }
+      .navbar-brand {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: #fff !important;
+      }
+      .nav-link {
+        color: #fff !important;
+        margin-right: 15px;
+        font-weight: 500;
+      }
+      .nav-link:hover {
+        color: #ff66ff !important;
+      }
+
+      .product-section {
+        padding: 60px 20px;
+      }
+      .product-card {
+        background: #fff;
+        border-radius: 15px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        transition: 0.3s;
+        overflow: hidden;
+      }
+      .product-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 6px 18px rgba(106, 13, 173, 0.5);
+      }
+      .product-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+      .product-body {
+        padding: 20px;
+        text-align: center;
+      }
+      .product-body h5 {
+        color: #2a003f;
+        font-weight: 600;
+      }
+      .product-body p {
+        font-size: 0.95rem;
+        color: #555;
+      }
+      .btn-shop {
+        background: linear-gradient(90deg, #2a003f, #6a0dad);
+        color: white;
+        border-radius: 30px;
+        padding: 8px 20px;
+        text-decoration: none;
+        display: inline-block;
+        font-weight: 500;
+      }
+      .btn-shop:hover {
+        background: linear-gradient(90deg, #6a0dad, #ff66ff);
+        color: white;
+      }
+      footer {
+        margin-top: 60px;
+        background: linear-gradient(90deg, #2a003f, #6a0dad);
+        color: white;
+        text-align: center;
+        padding: 25px;
+      }
+      footer a {
+        color: white;
+        font-size: 1.5rem;
+        margin: 0 10px;
+        transition: 0.3s;
+      }
+      footer a:hover {
+        color: #ff66ff;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="home.html">BitBloom</a>
+        <button
+          class="navbar-toggler text-white"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="home.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="pc.html">PC & Laptop</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="smartphone.html">Smartphone</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="aksesori.html">Aksesoris</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="kategori.html">Kategori</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">Tentang</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Kontak</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Produk PC & Laptop -->
+    <section class="product-section container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold" style="color: #2a003f">Rekomendasi PC & Laptop</h2>
+        <p class="text-muted">
+          Produk terbaik dari kategori PC & laptop, langsung link ke Shopee.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Contoh produk menggunakan product_entity -->
+        <div class="col-md-4">
+          <div class="product-card">
+            <img
+              src="https://down-id.img.susercontent.com/file/id-11134207-7r98y-lqdcnyxytp5x3f"
+              alt="Laptop Example"
+            />
+            <div class="product-body">
+              <h5>ASUS Vivobook 15</h5>
+              <p>Desain tipis & performa mumpuni</p>
+              <a
+                href="https://shopee.co.id/search?keyword=ASUS%20Vivobook%2015"
+                target="_blank"
+                class="btn-shop"
+                >Lihat di Shopee</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="product-card">
+            <img
+              src="https://down-id.img.susercontent.com/file/id-11134207-7r98u-lltp0mqu1v0r63"
+              alt="Laptop Example 2"
+            />
+            <div class="product-body">
+              <h5>Laptop Another Brand</h5>
+              <p>Spesifikasi tinggi untuk kebutuhan berat</p>
+              <a
+                href="https://shopee.co.id/search?keyword=laptop%20gaming"
+                target="_blank"
+                class="btn-shop"
+                >Lihat di Shopee</a
+              >
+            </div>
+          </div>
+        </div>
+        <!-- Tambah produk lain sesuai kebutuhan -->
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 BitBloom | PC & Laptop</p>
+      <div>
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-shop"></i></a>
+      </div>
+    </footer>
+  </body>
+</html>

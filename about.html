@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tentang Kami - BitBloom</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        background: #ffffff;
+        color: #111;
+      }
+      .navbar {
+        background: linear-gradient(90deg, #2a003f, #6a0dad);
+        padding: 15px;
+      }
+      .navbar-brand {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: #fff !important;
+      }
+      .nav-link {
+        color: #fff !important;
+        margin-right: 15px;
+        font-weight: 500;
+      }
+      .nav-link:hover {
+        color: #ff66ff !important;
+      }
+
+      /* Header */
+      .about-header {
+        background: linear-gradient(90deg, #6a0dad, #2a003f);
+        color: #fff;
+        text-align: center;
+        padding: 80px 20px;
+        border-radius: 0 0 25px 25px;
+      }
+      .about-header h1 {
+        font-weight: bold;
+        font-size: 2.8rem;
+      }
+      .about-header p {
+        margin-top: 10px;
+        font-size: 1.2rem;
+      }
+
+      /* About Content */
+      .about-section {
+        margin: 60px auto;
+        max-width: 1000px;
+        text-align: center;
+      }
+      .about-section h2 {
+        color: #3a0ca3;
+        font-weight: 700;
+        margin-bottom: 20px;
+      }
+      .about-section p {
+        font-size: 1.1rem;
+        line-height: 1.8;
+      }
+
+      /* Visi Misi */
+      .visi-misi {
+        background: #f9f9f9;
+        padding: 50px 20px;
+        border-radius: 15px;
+        box-shadow: 0 0 15px rgba(106, 13, 173, 0.3);
+        margin-top: 60px;
+      }
+      .visi-misi h3 {
+        text-align: center;
+        font-weight: 700;
+        color: #6a0dad;
+        margin-bottom: 30px;
+      }
+
+      /* Tim */
+      .team-section {
+        margin: 80px auto;
+      }
+      .team-section h3 {
+        text-align: center;
+        color: #3a0ca3;
+        font-weight: bold;
+        margin-bottom: 40px;
+      }
+      .team-card {
+        background: #fff;
+        border-radius: 15px;
+        box-shadow: 0 0 12px rgba(106, 13, 173, 0.3);
+        padding: 20px;
+        transition: 0.3s;
+        text-align: center;
+      }
+      .team-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 0 18px rgba(255, 102, 255, 0.7);
+      }
+      .team-card img {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 15px;
+        border: 3px solid #6a0dad;
+      }
+      .team-card h5 {
+        color: #6a0dad;
+        font-weight: 600;
+      }
+      .team-card p {
+        font-size: 0.95rem;
+      }
+
+      /* Footer */
+      footer {
+        margin-top: 70px;
+        padding: 25px;
+        text-align: center;
+        background: linear-gradient(90deg, #2a003f, #6a0dad);
+        color: white;
+      }
+      footer a {
+        color: white;
+        font-size: 1.5rem;
+        margin: 0 10px;
+        transition: 0.3s;
+      }
+      footer a:hover {
+        color: #ff66ff;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+                <img
+          src="logo bitbloom.png"
+          alt="logo bitbloom"
+          width="60px"
+          height="60px"
+        />
+        <a class="navbar-brand" href="home.html">BitBloom</a>
+        <button
+          class="navbar-toggler text-white"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="home.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="kategori.html">Kategori</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="about.html">Tentang</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Kontak</a>
+            </li>
+          </ul>
+          <a href="#" class="btn btn-outline-light"
+            ><i class="bi bi-cart3"></i
+          ></a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="about-header">
+      <h1>Tentang BitBloom</h1>
+      <p>Menyediakan solusi IT & teknologi modern untuk semua kebutuhan Anda</p>
+    </section>
+
+    <!-- About -->
+    <div class="about-section container">
+      <h2>Siapa Kami?</h2>
+      <p>
+        <strong>BitBloom</strong> adalah toko IT & teknologi modern yang hadir
+        untuk memberikan pengalaman belanja yang lebih mudah, aman, dan
+        terpercaya. Website ini dirancang untuk membantu pengguna menemukan
+        produk IT terbaik – mulai dari laptop, komputer, hingga aksesoris gaming
+        – dengan kualitas terjamin dan harga bersaing.
+      </p>
+    </div>
+
+    <!-- Visi Misi -->
+    <div class="container visi-misi">
+      <h3>Visi & Misi Kami</h3>
+      <div class="row text-center">
+        <div class="col-md-6">
+          <h5><i class="bi bi-eye"></i> Visi</h5>
+          <p>
+            Menjadi toko IT online terpercaya yang mendukung perkembangan dunia
+            digital dengan produk-produk inovatif dan berkualitas.
+          </p>
+        </div>
+        <div class="col-md-6">
+          <h5><i class="bi bi-bullseye"></i> Misi</h5>
+          <p>
+            Memberikan kemudahan belanja, pelayanan terbaik, serta dukungan
+            teknis profesional untuk setiap pelanggan kami.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tim -->
+    <section class="team-section container">
+      <h3>Tim Kami</h3>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="team-card">
+            <img src="arin.jpg" alt="Support" />
+            <h5>Arin Febriana</h5>
+            <p>Customer Support Lead</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="team-card">
+            <img
+              src="https://source.unsplash.com/200x200/?person,man"
+              alt="Founder"
+            />
+            <h5>Rian Nugroho</h5>
+            <p>Founder & CEO</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="team-card">
+            <img
+              src="https://source.unsplash.com/200x200/?developer,tech"
+              alt="Developer"
+            />
+            <h5>Dani Pratama</h5>
+            <p>Web Developer</p>
+          </div>
+        </div>
+      </div>
+       <div class="row g-4">
+        <div class="col-md-4">
+          <div class="team-card">
+            <img src="arin.jpg" alt="Support" />
+            <h5>Arin Febriana</h5>
+            <p>Customer Support Lead</p>
+          </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 BitBloom | Toko IT & Teknologi Modern</p>
+      <div>
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-shop"></i></a>
+      </div>
+    </footer>
+  </body>
+</html>

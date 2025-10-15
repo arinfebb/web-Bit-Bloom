@@ -1,0 +1,165 @@
+/* Reset & Font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+  color: #222;
+}
+
+/* Header & Nav */
+header {
+  background: linear-gradient(90deg, #0a0f2c, #152056);
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 24px;
+  color: #00bfff;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00bfff;
+}
+
+/* Hero Section */
+.hero {
+  height: 70vh;
+  background: linear-gradient(to right, #0a0f2c, #1b2a6d);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.hero button {
+  padding: 12px 25px;
+  background: #00bfff;
+  border: none;
+  border-radius: 25px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background: #009acd;
+}
+
+/* Section */
+section {
+  padding: 50px 80px;
+  text-align: center;
+}
+
+section h3 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #152056;
+}
+
+/* Produk Grid */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.product-card h4 {
+  font-size: 18px;
+  margin: 15px;
+}
+
+.product-card p {
+  color: #00bfff;
+  font-weight: bold;
+}
+
+.product-card a {
+  display: inline-block;
+  margin: 15px;
+  padding: 8px 15px;
+  background: #152056;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.product-card a:hover {
+  background: #00bfff;
+}
+
+/* Footer */
+footer {
+  background: #0a0f2c;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 50px;
+}
+
+footer .socials img {
+  width: 28px;
+  margin: 0 8px;
+  filter: invert(1);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+footer .socials img:hover {
+  transform: scale(1.2);
+}
